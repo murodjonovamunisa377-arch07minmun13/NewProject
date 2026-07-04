@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "M35Q1YT7lH8=",
+  "success": true,
+  "projectFilePath": "/Users/nosirbekxakimov/Desktop/gitTes/NewProject/NewProject.csproj",
+  "expectedPackageFiles": [
+    "/Users/nosirbekxakimov/.nuget/packages/microsoft.aspnetcore.openapi/9.0.3/microsoft.aspnetcore.openapi.9.0.3.nupkg.sha512",
+    "/Users/nosirbekxakimov/.nuget/packages/microsoft.openapi/1.6.17/microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}
